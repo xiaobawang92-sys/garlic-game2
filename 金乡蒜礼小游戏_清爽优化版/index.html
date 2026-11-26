@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#faf6ff">
+  <title>金乡蒜礼手作室 · 祝你胜蒜在握</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="phone-viewport">
+    <div class="app-shell cover-open" id="appShell" data-env="studio">
+
+      <!-- ==================== 2.5D 空间场景层（清透紫绿品牌语言：晴空蒜田 ↔ 丁香紫韵阳光花房） ==================== -->
+      <div class="spatial-scene" id="spatialScene" aria-hidden="true">
+
+        <!-- 空间A：户外晴空·金乡田园全景（第1阶段「采好蒜」激活） -->
+        <div class="env-layer env-field" id="envField">
+          <div class="field-sky">
+            <div class="field-sun"></div>
+            <div class="field-sunbeam"></div>
+            <div class="sky-cloud c1"></div>
+            <div class="sky-cloud c2"></div>
+          </div>
+
+          <!-- 远景：金乡古塔与大蒜博物馆淡紫绿地平线 -->
+          <div class="field-horizon parallax-item" data-depth="0.35">
+            <div class="distant-hill hill-left"></div>
+            <div class="distant-hill hill-right"></div>
+            <img class="horizon-landmark pagoda" src="assets/landmark-3.png" alt="">
+            <img class="horizon-landmark museum" src="assets/landmark-0.png" alt="">
+          </div>
+
+          <!-- 中景：层叠金乡蒜田与奶白淡紫田园篱笆 -->
+          <div class="field-midground parallax-item" data-depth="0.65">
+            <img class="mid-garlic-terraces" src="assets/garlic-fields.png" alt="">
+            <svg class="wooden-fence" viewBox="0 0 440 76" preserveAspectRatio="none">
+              <rect x="0" y="28" width="440" height="7" rx="3" fill="#efe6fa" stroke="#cbb4e6" stroke-width="1.2"/>
+              <rect x="0" y="50" width="440" height="7" rx="3" fill="#eae0f7" stroke="#cbb4e6" stroke-width="1.2"/>
+              <g fill="#fbf8ff" stroke="#cbb4e6" stroke-width="1.2">
+                <path d="M18 74 L18 18 L26 8 L34 18 L34 74 Z"/>
+                <path d="M68 74 L68 18 L76 8 L84 18 L84 74 Z"/>
+                <path d="M118 74 L118 18 L126 8 L134 18 L134 74 Z"/>
+                <path d="M168 74 L168 18 L176 8 L184 18 L184 74 Z"/>
+                <path d="M218 74 L218 18 L226 8 L234 18 L234 74 Z"/>
+                <path d="M268 74 L268 18 L276 8 L284 18 L284 74 Z"/>
+                <path d="M318 74 L318 18 L326 8 L334 18 L334 74 Z"/>
+                <path d="M368 74 L368 18 L376 8 L384 18 L384 74 Z"/>
+                <path d="M412 74 L412 18 L420 8 L428 18 L428 74 Z"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- 空间B：紫韵阳光花房·金乡蒜礼手作工坊（封面页 + 第2~4阶段激活，统一淡紫+奶白+春芽绿语言） -->
+        <div class="env-layer env-studio" id="envStudio">
+          <!-- 清透薰衣草奶白竖纹护墙板背景墙 -->
+          <div class="studio-wall"></div>
+
+          <!-- 花房顶部节庆紫绿三角小彩旗 -->
+          <svg class="studio-bunting" viewBox="0 0 430 74" preserveAspectRatio="none">
+            <path d="M-10 8 Q105 42 215 16 Q325 42 440 8" fill="none" stroke="#cfb8ec" stroke-width="1.8"/>
+            <polygon points="18,15 40,21 26,40" fill="#d3b3f7"/>
+            <polygon points="56,23 78,26 65,45" fill="#c7e496"/>
+            <polygon points="96,27 118,27 107,46" fill="#e5cffc"/>
+            <polygon points="138,26 160,23 151,43" fill="#d7ecae"/>
+            <polygon points="272,23 294,26 281,43" fill="#c7e496"/>
+            <polygon points="312,27 334,27 323,46" fill="#d3b3f7"/>
+            <polygon points="352,26 374,22 365,44" fill="#e5cffc"/>
+            <polygon points="390,20 412,14 404,37" fill="#c7e496"/>
+          </svg>
+
+          <!-- 后墙中景：奶白淡紫法式圆拱景窗 + 左右丁香白花艺搁板 -->
+          <div class="studio-back-props parallax-item" data-depth="0.45">
+            <!-- 左侧花房搁板：紫蒜苞淡紫盆栽 + 丝带卷 -->
+            <div class="wood-shelf shelf-left">
+              <div class="shelf-items">
+                <div class="potted-garlic">
+                  <img src="assets/flower-1.png" alt="">
+                  <span class="terracotta-pot"></span>
+                </div>
+                <div class="ribbon-spools">
+                  <span class="spool lilac"></span>
+                  <span class="spool sprout"></span>
+                </div>
+              </div>
+              <div class="shelf-plank"></div>
+            </div>
+
+            <!-- 中央法式奶白淡紫圆拱景窗 -->
+            <div class="arched-window">
+              <div class="window-glass">
+                <div class="win-sky"></div>
+                <div class="win-cloud wc1"></div>
+                <div class="win-cloud wc2"></div>
+                <img class="win-pagoda" src="assets/landmark-3.png" alt="">
+                <img class="win-fields" src="assets/garlic-fields.png" alt="">
+                <div class="win-pane-v"></div>
+                <div class="win-pane-h"></div>
+                <div class="win-glare"></div>
+              </div>
+              <div class="window-sill"></div>
+            </div>
+
+            <!-- 右侧花房搁板：绒线紫蒜花瓷瓶 + 礼签罐 -->
+            <div class="wood-shelf shelf-right">
+              <div class="shelf-items">
+                <div class="tag-jar">
+                  <span class="mini-tag-stick t1"></span>
+                  <span class="mini-tag-stick t2"></span>
+                  <span class="jar-body">福</span>
+                </div>
+                <div class="vase-garlic">
+                  <img src="assets/flower-2.png" alt="">
+                  <span class="ceramic-vase"></span>
+                </div>
+              </div>
+              <div class="shelf-plank"></div>
+            </div>
+          </div>
+
+          <!-- 窗户洒下的清透晨光淡紫柔光束 -->
+          <div class="studio-sunbeam"></div>
+
+          <!-- 近景：清透奶白丁香紫手作工作台 + 桌角紫绿手作道具 -->
+          <div class="studio-workbench parallax-item" data-depth="0.85">
+            <div class="workbench-edge"></div>
+            <div class="workbench-surface">
+              <!-- 左桌角：丁香紫手柄花艺剪刀 + 毛绒青蒜叶 -->
+              <div class="desk-prop prop-left">
+                <img class="desk-leaf" src="assets/flower-5.png" alt="">
+                <svg class="desk-scissors" viewBox="0 0 80 80">
+                  <line x1="28" y1="42" x2="72" y2="12" stroke="#c5bfd4" stroke-width="4" stroke-linecap="round"/>
+                  <line x1="34" y1="48" x2="74" y2="24" stroke="#b3abc4" stroke-width="4" stroke-linecap="round"/>
+                  <circle cx="42" cy="36" r="2.6" fill="#7c42af"/>
+                  <circle cx="20" cy="48" r="11" fill="none" stroke="#9b68cf" stroke-width="4.5"/>
+                  <circle cx="30" cy="62" r="11" fill="none" stroke="#854ebc" stroke-width="4.5"/>
+                </svg>
+              </div>
+
+              <!-- 右桌角：丁香紫与春芽绿双色毛线团 -->
+              <div class="desk-prop prop-right">
+                <svg class="desk-yarn" viewBox="0 0 92 76">
+                  <path d="M16 58 Q4 66 12 72 Q24 75 34 64" fill="none" stroke="#9b68cf" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="38" cy="46" r="20" fill="#c7a2f0" stroke="#8f5bc4" stroke-width="1.5"/>
+                  <path d="M22 40 Q38 28 54 42 M20 48 Q38 38 56 50 M26 58 Q40 48 52 58" fill="none" stroke="#f4ebff" stroke-width="2"/>
+                  <circle cx="64" cy="52" r="16" fill="#a8d05a" stroke="#789f32" stroke-width="1.5"/>
+                  <path d="M51 48 Q64 38 77 50 M52 56 Q64 48 76 58" fill="none" stroke="#eaf7cf" stroke-width="1.8"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 空间漂浮晶莹微光粒子 -->
+        <div class="dust-motes" id="dustMotes"></div>
+      </div>
+
+      <!-- 庆祝礼花粒子层 -->
+      <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+
+      <!-- ==================== 游戏内顶部导航栏（封面打开时自动隐藏，绝不穿透重叠！） ==================== -->
+      <header class="wx-navbar" id="topBar">
+        <div class="wx-nav-left">
+          <div class="wx-brand-title">
+            <img class="wx-mini-logo" src="assets/festival-logo.png" alt="金乡大蒜节">
+          </div>
+          <button id="quickBgmBtn" class="music-pill-btn" title="开关背景音乐">🎵 音乐</button>
+        </div>
+
+        <div class="wx-text-capsule" role="group" aria-label="游戏导航">
+          <button id="guideBtn" class="wx-text-btn">游戏说明</button>
+          <i class="wx-cap-divider"></i>
+          <button id="wxHomeBtn" class="wx-text-btn">回到主页</button>
+        </div>
+      </header>
+
+      <!-- ==================== 清爽 4 大阶段进度胶囊条 ==================== -->
+      <nav class="phase-bar" id="phaseBar" aria-label="手作阶段">
+        <ol class="phase-list" id="phaseList">
+          <li data-phase="1" class="active">
+            <span class="phase-num">1</span>
+            <b>采好蒜</b>
+          </li>
+          <li data-phase="2">
+            <span class="phase-num">2</span>
+            <b>扎花束</b>
+          </li>
+          <li data-phase="3">
+            <span class="phase-num">3</span>
+            <b>定礼签</b>
+          </li>
+          <li data-phase="4">
+            <span class="phase-num">4</span>
+            <b>送祝福</b>
+          </li>
+        </ol>
+      </nav>
+
+      <!-- ==================== 中央主舞台 ==================== -->
+      <main class="main-stage">
+
+        <!-- 阶段 1（步骤 1~3）：户外蒜田实景采收（大蒜拔出前深埋土垄中！） -->
+        <section class="scene" id="scene-harvest">
+          <div class="stage-center">
+            <div id="harvestStage" class="harvest-stage" data-step="0">
+              <img class="field-bloom left" src="assets/flower-1.png" alt="" aria-hidden="true">
+              <img class="field-bloom right" src="assets/flower-2.png" alt="" aria-hidden="true">
+
+              <div class="farmer-badge">
+                <img id="farmerArt" src="assets/farmer-1.svg" alt="金乡蒜农">
+                <span id="farmerCaption">蒜梗抽薹啦</span>
+              </div>
+
+              <div class="substep-pill" id="harvestSubPill">采收 1 / 3 · 抽蒜薹</div>
+
+              <!-- 第1关后层衬叶 -->
+              <div id="garlicBackLeaves" class="garlic-back-leaves" aria-hidden="true">
+                <svg viewBox="0 0 280 180">
+                  <path d="M134 172 C110 124 68 82 16 54 C58 92 94 132 120 174 Z" fill="#84ae3e" stroke="#658a28" stroke-width="2"/>
+                  <path d="M146 172 C170 124 212 82 264 54 C222 92 186 132 160 174 Z" fill="#8cb644" stroke="#658a28" stroke-width="2"/>
+                  <path d="M136 174 C120 116 98 66 72 18 C102 68 120 118 128 174 Z" fill="#9bc552" stroke="#6f9430" stroke-width="2"/>
+                  <path d="M144 174 C160 116 182 66 208 18 C178 68 160 118 152 174 Z" fill="#95bf4c" stroke="#6f9430" stroke-width="2"/>
+                </svg>
+              </div>
+
+              <!-- 第3关扒蒜皮专属：淡紫奶白手作圆托盘（避免大蒜悬空） -->
+              <div id="peelTray" class="peel-tray" hidden aria-hidden="true"></div>
+
+              <!-- 可交互采收主体：第2关大蒜在拔出前埋在 .harvest-soil 土层后方！ -->
+              <div id="harvestAction" class="harvest-action stage-0" role="button" tabindex="0">
+                <img id="harvestMaterial" src="assets/flower-3.png" alt="">
+
+                <div id="peelOverlay" class="peel-overlay" style="display:none" aria-hidden="true">
+                  <img id="peelLeft" class="peel-strip left" src="assets/garlic-bulb.png" alt="">
+                  <img id="peelRight" class="peel-strip right" src="assets/garlic-bulb.png" alt="">
+                  <img id="peelCenter" class="peel-strip center" src="assets/garlic-bulb.png" alt="">
+                </div>
+              </div>
+
+              <!-- 第1关前层：半埋在泥土里的毛绒大蒜头 + 向上生长的翠绿蒜梗套筒（包裹蒜薹根部） -->
+              <div id="garlicSheath" class="garlic-sheath" aria-hidden="true">
+                <svg class="stalk-collar-svg" viewBox="0 0 280 220">
+                  <path d="M126 116 C98 82 58 60 12 52 C56 74 92 100 118 134 Z" fill="#a2cc59" stroke="#709632" stroke-width="2"/>
+                  <path d="M154 116 C182 82 222 60 268 52 C224 74 188 100 162 134 Z" fill="#aad262" stroke="#709632" stroke-width="2"/>
+                  <path d="M36 62 Q82 84 116 118 M244 62 Q198 84 164 118" fill="none" stroke="#eef8d6" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.9"/>
+                  <path d="M118 128 L121 30 Q140 44 159 30 L162 128 Z" fill="#b5dc6c" stroke="#719632" stroke-width="2.2"/>
+                  <path d="M128 122 L130 38 M152 122 L150 38" stroke="#e9f6cb" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.85"/>
+                </svg>
+                <img class="base-garlic-bulb" src="assets/garlic-bulb.png" alt="">
+              </div>
+
+              <!-- 前景春泥土垄（z-index 高于未拔出的大蒜下半部，把须根与下半截蒜瓣稳稳埋在土里！） -->
+              <div class="harvest-soil"></div>
+              <div class="gesture-pill" id="gestureHint">握住蒜薹从蒜梗里向上抽 ↑</div>
+              <div id="harvestClearBanner" class="clear-banner" hidden></div>
+            </div>
+          </div>
+
+          <div class="bottom-dock">
+            <div class="dock-status">
+              <div class="status-top">
+                <strong id="harvestTitle">从蒜梗里抽青绿蒜薹</strong>
+                <em id="harvestProgressVal">0 / 3 把</em>
+              </div>
+              <div class="meter-track"><div class="meter-fill" id="harvestMeter"></div></div>
+              <p class="status-sub" id="harvestFeedback">按住蒜薹向上提（或轻点），从蒜梗芯里抽满 3 把</p>
+            </div>
+            <button id="harvestNextBtn" class="dock-cta" disabled>🔒 需 3 把</button>
+          </div>
+        </section>
+
+        <!-- 阶段 2A（步骤 4）：铺在紫韵花房工作台上的手作绕线垫 -->
+        <section class="scene" id="scene-4">
+          <div class="stage-center studio-pad-stage">
+            <div class="craft-frame">
+              <span class="paper-tape"></span>
+              <div class="stage-float-tag">手作台 1 / 2 · 绕专属毛线蒜薹</div>
+              <canvas id="craftCanvas" width="680" height="680" aria-label="绕毛线蒜薹画布"></canvas>
+              <span id="craftNeedle" hidden>⌁</span>
+            </div>
+          </div>
+
+          <div class="bottom-dock vertical-dock">
+            <div class="dock-row-between">
+              <div class="color-dots-wrap">
+                <span class="mini-label">毛线色</span>
+                <div class="color-dots" id="craftColors"></div>
+              </div>
+              <div class="mini-actions">
+                <button id="undoCraft" class="pill-btn" disabled>↶ 撤回</button>
+                <button id="clearCraft" class="pill-btn">重绕</button>
+                <button id="skipCraftBtn" class="pill-btn ghost">直接扎花 ▸</button>
+              </div>
+            </div>
+            <div class="dock-pair">
+              <div class="dock-status compact">
+                <div class="status-top">
+                  <strong>在手作垫上绕一枝毛绒蒜薹</strong>
+                  <em id="craftProgressVal">0%</em>
+                </div>
+                <div class="meter-track"><div class="meter-fill" id="craftMeter"></div></div>
+              </div>
+              <button id="craftNextBtn" class="dock-cta" disabled>🔒 绕好解锁</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 阶段 2B（步骤 5）：直接在紫韵花房工作台上自由扎花束 -->
+        <section class="scene" id="scene-5">
+          <div class="stage-center arrange-stage">
+            <div class="open-workbench-stage">
+              <canvas id="bouquetCanvas" width="900" height="1200" aria-label="花束创作工作台"></canvas>
+              <div class="canvas-floating-tip" id="canvasDirectTip">点选花材可直接在工作台上拖动 · 旋转缩放 · 置顶</div>
+            </div>
+          </div>
+
+          <div class="bottom-dock vertical-dock arrange-dock">
+            <div class="dock-tabs" id="arrangeDockTabs">
+              <button class="active" data-pane="materials">✿ 加花材</button>
+              <button data-pane="presets">✦ 灵感花束</button>
+              <button data-pane="inspect" id="inspectTabBtn">⚙ 精细调节</button>
+            </div>
+
+            <div class="dock-pane" id="pane-materials">
+              <div class="h-scroll-grid" id="assetGrid"></div>
+            </div>
+
+            <div class="dock-pane" id="pane-presets" hidden>
+              <div class="preset-strip" id="presetGrid"></div>
+            </div>
+
+            <div class="dock-pane" id="pane-inspect" hidden>
+              <div id="noStemTip" class="empty-inspect">轻点工作台上的任意花材，既可用彩色圆点手柄直接旋转缩放，也可在此微调。</div>
+              <div id="stemControls" hidden>
+                <div class="sliders-row">
+                  <label>大小 <input type="range" id="sizeRange" min="0.55" max="1.45" step="0.01"></label>
+                  <label>角度 <input type="range" id="angleRange" min="-75" max="75" step="1"></label>
+                </div>
+                <div class="layer-bar">
+                  <button id="layerTopBtn" class="pill-btn">置于顶层</button>
+                  <button id="layerUpBtn" class="pill-btn">上移一层</button>
+                  <button id="layerDownBtn" class="pill-btn">下移一层</button>
+                  <button id="layerBottomBtn" class="pill-btn">置于底层</button>
+                  <button id="rewireYarnBtn" class="pill-btn">重绕毛线</button>
+                  <button id="removeStemBtn" class="pill-btn danger">取下</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="dock-pair">
+              <div class="dock-status compact">
+                <div class="status-top">
+                  <strong id="stemStatusLabel">已放 2 / 4 枝花材</strong>
+                  <button id="undoArrangeBtn" class="text-link" disabled>↶ 撤销</button>
+                </div>
+                <p class="status-sub" id="selectedName">轻点花材放到工作台上，满 4 枝解锁定制礼签</p>
+              </div>
+              <button id="arrangeNextBtn" class="dock-cta" disabled>🔒 再添 2 枝</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 阶段 3A（步骤 6）：挑选包装纸、丝带与金乡礼签 -->
+        <section class="scene" id="scene-6">
+          <div class="stage-center easel-stage">
+            <div class="canvas-frame easel-card">
+              <span class="paper-tape"></span>
+              <canvas id="wrapPreviewCanvas" width="900" height="1200" aria-label="包装预览"></canvas>
+            </div>
+          </div>
+
+          <div class="bottom-dock vertical-dock">
+            <div class="subphase-switch">
+              <button class="active" type="button">① 搭配清透包装与礼签</button>
+              <button id="jumpToNoteTab" type="button">② 写祝福语与落款 ▸</button>
+            </div>
+            <div class="wrap-controls">
+              <div class="swatch-line">
+                <span>包装纸</span>
+                <div class="swatch-row" id="paperColors"></div>
+              </div>
+              <div class="swatch-line">
+                <span>丝带色</span>
+                <div class="swatch-row" id="ribbonColors"></div>
+              </div>
+              <div class="swatch-line">
+                <span>海报底</span>
+                <div class="swatch-row" id="bgColors"></div>
+                <label class="pattern-chip"><input type="checkbox" id="patternToggle" checked> 田垄丝纹</label>
+              </div>
+              <div class="landmark-row" id="landmarkChoices"></div>
+            </div>
+            <div class="dock-pair">
+              <div class="dock-status compact">
+                <strong>挑选清透包装与金乡礼签</strong>
+                <p class="status-sub">点击色圆与金乡地标吊牌，实时预览成礼配色</p>
+              </div>
+              <button id="wrapNextBtn" class="dock-cta ready">去写祝福 ▸</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 阶段 3B（步骤 7）：写祝福语与落款 -->
+        <section class="scene" id="scene-7">
+          <div class="stage-center easel-stage">
+            <div class="canvas-frame easel-card">
+              <span class="paper-tape"></span>
+              <canvas id="notePreviewCanvas" width="900" height="1200" aria-label="心意海报预览"></canvas>
+            </div>
+          </div>
+
+          <div class="bottom-dock vertical-dock">
+            <div class="subphase-switch">
+              <button id="backToWrapTab" type="button">◂ 返回调包装配色</button>
+              <button class="active" type="button">② 写祝福语与落款</button>
+            </div>
+            <div class="note-inputs">
+              <div class="headline-chips" id="headlineChips"></div>
+              <div class="input-row-2">
+                <label>送给哪位朋友
+                  <input id="recipientInput" maxlength="14" placeholder="如：即将考试的TA">
+                </label>
+                <label>你的署名落款
+                  <input id="senderInput" maxlength="12" placeholder="写下你的名字">
+                </label>
+              </div>
+              <label class="msg-field">好运祝福语（44字以内，也可点下方快捷金句）
+                <input id="messageInput" maxlength="44" placeholder="写一句送给朋友的祝福…">
+              </label>
+              <div class="quote-chips" id="quoteChips"></div>
+            </div>
+            <div class="dock-pair">
+              <div class="dock-status compact">
+                <strong>定制专属心意卡片</strong>
+                <p class="status-sub">文字与金乡节庆码将实时印制在蒜礼海报上</p>
+              </div>
+              <button id="noteNextBtn" class="dock-cta ready">去亲手包扎 ▸</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 阶段 4A（步骤 8）：在花房工作台上亲手折纸与系蝴蝶结 -->
+        <section class="scene" id="scene-8">
+          <div class="stage-center">
+            <div class="ritual-stage" id="ritualStage">
+              <canvas id="ritualCanvas" width="600" height="800"></canvas>
+              <div id="foldLeft" class="fold-sheet left" role="button" tabindex="0"><span>拖向中间 →</span></div>
+              <div id="foldRight" class="fold-sheet right" role="button" tabindex="0"><span>← 拖向中间</span></div>
+              <div id="foldTarget" class="fold-target">♡</div>
+
+              <div id="ribbonGame" hidden>
+                <svg viewBox="0 0 360 280" class="knot-guide">
+                  <path d="M180 175 C25 45 35 245 180 175 C325 55 330 250 180 175"/>
+                </svg>
+                <span class="loop-target left">左边小耳朵</span>
+                <span class="loop-target right">右边小耳朵</span>
+                <button class="ribbon-handle left" id="tieLeft">拉我</button>
+                <button class="ribbon-handle right" id="tieRight">拉我</button>
+                <span id="finishedBow" hidden>⋈</span>
+              </div>
+
+              <div id="ritualStamp" class="ritual-stamp" hidden>胜蒜<br>在握</div>
+
+              <div id="ritualCard" class="ritual-card" hidden>
+                <small>✦ 这一束金乡好礼 · 已系紧心意 ✦</small>
+                <strong id="revealMessage"></strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="bottom-dock">
+            <div class="dock-status">
+              <div class="status-top">
+                <strong id="ritualTitle">在手作台上折起包装纸</strong>
+                <em id="ritualBadge">0 / 2</em>
+              </div>
+              <p class="status-sub" id="ritualHint">把左右两片包装纸拖向中间（或直接轻点）</p>
+            </div>
+            <button id="ritualNextBtn" class="dock-cta" disabled>🔒 待包扎</button>
+          </div>
+        </section>
+
+        <!-- 阶段 4B（步骤 9）：成礼海报结算 + 社交裂变闭环 -->
+        <section class="scene" id="scene-9">
+          <div class="stage-center result-stage">
+            <div class="poster-frame easel-card">
+              <span class="paper-tape"></span>
+              <span class="result-complete-pill">✦ 专属蒜礼已生成 · 含扫码互动角标</span>
+              <canvas id="posterCanvas" width="1200" height="1600"></canvas>
+            </div>
+          </div>
+
+          <div class="bottom-dock vertical-dock result-dock">
+            <div class="result-cta-row">
+              <button id="openShareBtn" class="dock-cta ready full-cta">分享给微信好友 / 保存高清海报 ✧</button>
+            </div>
+            <div class="result-sub-row">
+              <button id="openUnpackBtn" class="pill-btn accent-pill flex-wide">🎁 预览好友拆礼效果</button>
+              <button id="copyCopyBtn" class="pill-btn flex1">复制文案</button>
+              <button id="playAgainBtn" class="pill-btn flex1">再做一束</button>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- ==================== 社交传播闭环：模拟微信好友「收礼拆开」互动页 ==================== -->
+      <div class="unpack-overlay" id="unpackOverlay" hidden>
+        <div class="unpack-topbar">
+          <button id="closeUnpackBtn" class="unpack-back-btn">‹ 返回成礼页</button>
+          <span class="unpack-nav-title">微信好友收礼视角</span>
+          <span class="unpack-spacer"></span>
+        </div>
+
+        <div class="unpack-body" id="unpackSealedView">
+          <div class="wx-chat-bubble">
+            <span class="wx-chat-avatar">蒜</span>
+            <div class="wx-chat-card">
+              <small>微信小程序 · 金乡蒜礼手作室</small>
+              <p id="unpackBubbleTitle">送你一束亲手扎的金乡好运蒜花，祝你胜蒜在握！</p>
+            </div>
+          </div>
+
+          <div class="gift-envelope" id="giftEnvelopeCard" role="button" tabindex="0">
+            <div class="envelope-ribbon-v"></div>
+            <div class="envelope-ribbon-h"></div>
+            <div class="envelope-seal">好蒜<br>送福</div>
+            <div class="envelope-meta">
+              <span class="env-eyebrow">JINXIANG GARLIC GIFT</span>
+              <h3 id="unpackToLabel">To：正在努力的你</h3>
+              <p id="unpackFromLabel">来自 好友 亲手为你扎的一束胜蒜花</p>
+            </div>
+            <button id="triggerUnpackBtn" class="unpack-open-btn">✨ 轻点丝带 · 拆开蒜礼</button>
+          </div>
+        </div>
+
+        <div class="unpack-body" id="unpackOpenedView" hidden>
+          <div class="unpack-bloom-wrap">
+            <canvas id="unpackBouquetCanvas" width="720" height="720" aria-label="拆开的专属蒜花束"></canvas>
+          </div>
+
+          <div class="unpack-greeting-card">
+            <div class="greeting-badge">金乡大蒜节 · 专属好运礼签</div>
+            <h3 id="unpackHeadlineText">祝你，胜蒜在握！</h3>
+            <p class="greeting-to" id="unpackCardTo">送给 正在努力的你：</p>
+            <p class="greeting-msg" id="unpackCardMsg">送你一束亲手扎的金乡蒜花，愿你所求皆如愿，胜蒜在握！</p>
+            <p class="greeting-from" id="unpackCardFrom">—— 来自 关心你的朋友</p>
+          </div>
+
+          <div class="unpack-viral-actions">
+            <button id="viralMakeOwnBtn" class="cover-primary-btn">🌱 我也扎一束，回赠给 TA <span>▸</span></button>
+            <button id="backToPosterFromUnpack" class="unpack-secondary-btn">收下好运 · 返回我的成礼海报</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 底部「分享至」弹层 ==================== -->
+      <div class="share-overlay" id="shareOverlay" hidden>
+        <div class="share-poster-stage">
+          <img id="sharePosterImg" alt="金乡丰收蒜礼海报">
+          <p class="share-longpress-tip">长按上方海报可直接保存到手机相册</p>
+        </div>
+
+        <div class="share-sheet">
+          <div class="share-sheet-head">
+            <span>分享这份金乡好运</span>
+            <button id="closeShareBtn" class="share-close" aria-label="关闭分享">×</button>
+          </div>
+          <div class="share-sheet-body">
+            <div class="share-thumb-wrap">
+              <img id="shareThumbImg" alt="海报缩略图">
+            </div>
+            <div class="share-divider"></div>
+            <div class="share-channels">
+              <button id="shareWechatBtn" class="share-channel">
+                <span class="channel-icon wechat">
+                  <svg viewBox="0 0 36 36" width="28" height="28" fill="#fff">
+                    <path d="M14.2 8C8.6 8 4 11.8 4 16.5c0 2.7 1.5 5.1 3.8 6.7l-.9 2.9 3.2-1.6c1.3.4 2.7.6 4.1.6.4 0 .8 0 1.2-.1-.3-.8-.4-1.6-.4-2.5 0-4.4 4.1-8 9.2-8 .4 0 .8 0 1.2.1C24.5 10.8 19.8 8 14.2 8zm-3.5 6.8a1.4 1.4 0 1 1 0-2.8 1.4 1.4 0 0 1 0 2.8zm7 0a1.4 1.4 0 1 1 0-2.8 1.4 1.4 0 0 1 0 2.8z"/>
+                    <path d="M24.2 15.8c-4.5 0-8.2 3.1-8.2 6.9 0 3.8 3.7 6.9 8.2 6.9 1.1 0 2.2-.2 3.2-.5l2.6 1.3-.7-2.4c1.9-1.3 3.1-3.2 3.1-5.3 0-3.8-3.7-6.9-8.2-6.9zm-2.8 5.6a1.15 1.15 0 1 1 0-2.3 1.15 1.15 0 0 1 0 2.3zm5.6 0a1.15 1.15 0 1 1 0-2.3 1.15 1.15 0 0 1 0 2.3z"/>
+                  </svg>
+                </span>
+                <b>微信好友</b>
+              </button>
+
+              <button id="shareMomentsBtn" class="share-channel">
+                <span class="channel-icon moments">
+                  <svg viewBox="0 0 36 36" width="28" height="28">
+                    <path d="M18 4a14 14 0 0 1 10.7 5l-7.2 7.2A5 5 0 0 0 18 13V4z" fill="#e64340"/>
+                    <path d="M28.7 9A14 14 0 0 1 32 18h-9a5 5 0 0 0-1.5-3.5L28.7 9z" fill="#f7ba2a"/>
+                    <path d="M32 18a14 14 0 0 1-5 10.7l-7.2-7.2A5 5 0 0 0 23 18h9z" fill="#67c23a"/>
+                    <path d="M27 28.7A14 14 0 0 1 18 32v-9a5 5 0 0 0 3.5-1.5L27 28.7z" fill="#20a0ff"/>
+                    <path d="M18 32a14 14 0 0 1-10.7-5l7.2-7.2A5 5 0 0 0 18 23v9z" fill="#7c5cdb"/>
+                    <path d="M7.3 27A14 14 0 0 1 4 18h9a5 5 0 0 0 1.5 3.5L7.3 27z" fill="#409eff"/>
+                    <path d="M4 18A14 14 0 0 1 9 7.3l7.2 7.2A5 5 0 0 0 13 18H4z" fill="#8cc63f"/>
+                    <path d="M9 7.3A14 14 0 0 1 18 4v9a5 5 0 0 0-3.5 1.5L9 7.3z" fill="#ff7d45"/>
+                    <circle cx="18" cy="18" r="4.6" fill="#fff"/>
+                  </svg>
+                </span>
+                <b>朋友圈</b>
+              </button>
+
+              <button id="downloadPosterBtn" class="share-channel">
+                <span class="channel-icon save">
+                  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 4v11"/>
+                    <path d="M7.5 10.5L12 15l4.5-4.5"/>
+                    <path d="M5 19h14"/>
+                  </svg>
+                </span>
+                <b>保存图片</b>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== 封面主页（左上角Logo清晰独立，底部去掉冗余说明，背景纯享紫韵花房） ==================== -->
+      <div class="welcome-overlay" id="welcomeOverlay">
+        <div class="cover-wx-bar">
+          <div class="cover-brand-pill">
+            <img src="assets/festival-logo.png" alt="金乡大蒜节">
+          </div>
+          <div class="cover-right-btns">
+            <button id="coverBgmBtn" class="cover-bgm-btn">🎵 音乐：开</button>
+            <button id="coverGuideBtn" class="cover-bgm-btn">游戏说明</button>
+          </div>
+        </div>
+
+        <div class="cover-vertical">
+          <div class="cover-top-card">
+            <span class="cover-eyebrow-pill">金乡大蒜节 · 场景化手作送福小程序</span>
+            <h1>走进紫韵蒜礼花房，<br>祝 TA <span>胜蒜在握！</span></h1>
+            <p class="cover-sub">先去金乡晴空蒜田采好蒜，再回花房工作台绕线扎束、定制礼签，亲手包一份好运送给朋友。</p>
+          </div>
+
+          <div class="cover-hero" aria-hidden="true">
+            <div class="hero-circle">
+              <img class="float-item f1" src="assets/flower-0.png" alt="">
+              <img class="float-item f2" src="assets/flower-2.png" alt="">
+              <img class="float-item f3" src="assets/flower-3.png" alt="">
+              <img class="float-item f4" src="assets/flower-5.png" alt="">
+              <img class="float-item f5" src="assets/flower-1.png" alt="">
+              <div class="hero-stamp">金乡手作花房<br><strong>胜蒜在握</strong></div>
+            </div>
+          </div>
+
+          <div class="cover-bottom">
+            <button id="enterWithMusicBtn" class="cover-primary-btn">进入花房 · 给朋友扎一束胜蒜花 <span>▸</span></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 游戏说明与快捷设置弹窗 -->
+      <div class="modal-backdrop" id="guideModal" hidden>
+        <div class="guide-card">
+          <h3>游戏说明</h3>
+          <ol>
+            <li><strong>① 蒜田采好蒜</strong>：在金乡晴空田园里，从蒜梗芯抽出青绿蒜薹、晃松泥土拔出大蒜、剥好洁白蒜头。</li>
+            <li><strong>② 花房扎花束</strong>：回到紫韵阳光花房工作台，绕一枝毛线蒜薹，把花材摆上桌面；<strong>直接拖圆点手柄即可旋转缩放、置顶或取下</strong>。</li>
+            <li><strong>③ 定制礼签</strong>：搭配清透包装纸、丝带与金乡地标吊牌，写下送给朋友的好运祝福。</li>
+            <li><strong>④ 包扎送祝福</strong>：折拢包装纸、系好蝴蝶结生成带扫码角标的海报，还可<strong>预览微信好友拆开蒜礼</strong>的惊喜视角！</li>
+          </ol>
+
+          <div class="guide-quick-tools">
+            <button id="bgmToggle" class="pill-btn">🎵 背景音乐：开</button>
+            <button id="sfxToggle" class="pill-btn">🔔 互动音效：开</button>
+            <button id="restartBtn" class="pill-btn danger">↺ 重新开始</button>
+          </div>
+
+          <button id="closeGuideBtn" class="welcome-primary-btn">我知道了，继续体验</button>
+        </div>
+      </div>
+
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <script>
+    if (location.protocol === 'file:') {
+      document.write('<script src="assets-data.js"><\/script>');
+    }
+  </script>
+  <script src="game.js"></script>
+</body>
+</html>
